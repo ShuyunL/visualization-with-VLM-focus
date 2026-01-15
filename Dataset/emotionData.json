@@ -1,0 +1,350 @@
+{
+    "start_time": "00:00:00",
+    "end_time": "00:00:43",
+    "emotion": "neutral",
+    "description": "PersonD stands with his arms crossed, listening intently to the group discussion. His expression is focused and attentive as he observes the others.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:00:44",
+    "end_time": "00:00:46",
+    "emotion": "focused",
+    "description": "PersonD speaks, initiating a new phase of the task by saying, 'So we start with the individual face now.' He appears engaged and ready to guide the process.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:00:47",
+    "end_time": "00:01:00",
+    "emotion": "neutral",
+    "description": "PersonD returns to a listening posture, arms crossed, observing the group's interaction. He maintains a calm and neutral demeanor while others speak.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:01:01",
+    "end_time": "00:01:22",
+    "emotion": "thoughtful",
+    "description": "PersonD listens quietly, occasionally glancing at the others. His expression suggests he is processing the information being discussed, appearing contemplative.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:01:23",
+    "end_time": "00:02:22",
+    "emotion": "neutral",
+    "description": "PersonD remains in a passive listening role, arms crossed. He watches the group dynamics unfold without speaking, maintaining a steady, observant gaze.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:02:23",
+    "end_time": "00:02:27",
+    "emotion": "engaged",
+    "description": "PersonD briefly uncrosses his arms and gestures with his hands while speaking, indicating active participation in the conversation about using parachute silk.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:02:28",
+    "end_time": "00:03:18",
+    "emotion": "neutral",
+    "description": "PersonD reverts to his previous posture with arms crossed, listening to the ongoing debate. His expression is calm and non-committal as he absorbs the different viewpoints.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:03:19",
+    "end_time": "00:03:21",
+    "emotion": "confident",
+    "description": "PersonD interjects with a clear, factual statement, 'Dirt because there's some gravity,' looking directly at the speaker. He appears confident in his knowledge.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:03:22",
+    "end_time": "00:04:00",
+    "emotion": "neutral",
+    "description": "PersonD listens again, arms crossed, as the discussion continues. He nods slightly at times, showing he is following the conversation but not actively contributing.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:04:01",
+    "end_time": "00:04:03",
+    "emotion": "focused",
+    "description": "PersonD speaks again, clarifying the turn order with, 'It's actually the time just for participant.' He looks at the group to ensure they understand the procedure.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:04:04",
+    "end_time": "00:04:10",
+    "emotion": "neutral",
+    "description": "PersonD listens as PersonB speaks, maintaining his composed, arms-crossed stance. He appears patient and ready for his next turn to speak.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:04:11",
+    "end_time": "00:04:14",
+    "emotion": "humorous",
+    "description": "PersonD makes a lighthearted comment, 'I just want to survive,' accompanied by a slight smile and a dismissive wave of his hand, adding humor to the serious discussion.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:04:15",
+    "end_time": "00:04:27",
+    "emotion": "neutral",
+    "description": "PersonD listens to the group's agreement on the next steps. He remains quiet, observing the consensus-building process with a neutral expression.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:04:28",
+    "end_time": "00:04:42",
+    "emotion": "thoughtful",
+    "description": "PersonD scratches his head, a gesture indicating he is thinking or perhaps confused by the discussion about magnetic frequencies. He appears pensive.",
+    "confidence": 0.75
+}
+{
+    "start_time": "00:04:43",
+    "end_time": "00:04:45",
+    "emotion": "curious",
+    "description": "PersonD asks a clarifying question, 'Is it like radio frequencies?' He leans forward slightly, showing genuine curiosity about the technical details.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:04:46",
+    "end_time": "00:04:50",
+    "emotion": "skeptical",
+    "description": "PersonD follows up with another question, 'So, like, how does the radio work?' His tone and expression suggest he is questioning the practicality of the proposed solution.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:04:51",
+    "end_time": "00:05:05",
+    "emotion": "neutral",
+    "description": "PersonD listens to PersonB's explanation about the radio working on the moon. He maintains a neutral, listening posture, absorbing the information.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:05:06",
+    "end_time": "00:05:10",
+    "emotion": "amused",
+    "description": "PersonD smiles and laughs along with the group at PersonA's joke about tying people up with rope. He appears relaxed and enjoying the camaraderie.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:05:11",
+    "end_time": "00:05:31",
+    "emotion": "neutral",
+    "description": "PersonD returns to a listening state, arms crossed. He watches the group discuss the logistics of lighting flares, remaining calm and observant.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:05:32",
+    "end_time": "00:05:35",
+    "emotion": "agreeing",
+    "description": "PersonD nods in agreement with PersonA's suggestion that putting oxygen in the raft could be a viable solution. His expression is one of concurrence.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:05:36",
+    "end_time": "00:05:50",
+    "emotion": "neutral",
+    "description": "PersonD listens as PersonA elaborates on the idea of releasing oxygen in the raft. He remains quiet, observing the creative problem-solving.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:05:51",
+    "end_time": "00:05:54",
+    "emotion": "amused",
+    "description": "PersonD laughs along with the group at the absurdity of PersonC's suggestion to 'build a new spaceship.' He seems entertained by the imaginative ideas.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:05:55",
+    "end_time": "00:06:10",
+    "emotion": "neutral",
+    "description": "PersonD listens to the group's continued brainstorming. He maintains his usual posture, watching the discussion with a calm, neutral expression.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:06:11",
+    "end_time": "00:06:20",
+    "emotion": "thoughtful",
+    "description": "PersonD listens intently as PersonA prioritizes food and water. He appears to be considering this strategic approach, his expression thoughtful.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:06:21",
+    "end_time": "00:06:30",
+    "emotion": "neutral",
+    "description": "PersonD remains in a listening pose, arms crossed, as PersonA expresses frustration with the difficulty of the task. He offers no reaction, simply observing.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:06:31",
+    "end_time": "00:06:41",
+    "emotion": "neutral",
+    "description": "PersonD continues to listen as the group discusses the uselessness of flares. He remains composed and uninvolved in the immediate debate.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:06:42",
+    "end_time": "00:06:55",
+    "emotion": "neutral",
+    "description": "PersonD watches as PersonA lists the items they have. He remains still, absorbing the recap of their resources with a neutral expression.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:06:56",
+    "end_time": "00:07:05",
+    "emotion": "thoughtful",
+    "description": "PersonD listens as PersonA begins to recount their previous choices. He appears to be mentally reviewing the past decisions, looking thoughtful.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:07:06",
+    "end_time": "00:07:20",
+    "emotion": "neutral",
+    "description": "PersonD listens to PersonB's list of items. He maintains his arms-crossed stance, observing the group's attempt to reconstruct their strategy.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:07:21",
+    "end_time": "00:07:30",
+    "emotion": "neutral",
+    "description": "PersonD remains quiet as PersonA confirms the list of items. He shows no visible reaction, simply continuing to observe the group's discussion.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:07:31",
+    "end_time": "00:07:40",
+    "emotion": "neutral",
+    "description": "PersonD listens as PersonA recalls the items from the second round. He remains in his passive, observant role, arms crossed.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:07:41",
+    "end_time": "00:07:50",
+    "emotion": "amused",
+    "description": "PersonD smiles and laughs along with the group at PersonA's forgotten item, the life preserver for the pistol. He seems to enjoy the lighthearted moment.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:07:51",
+    "end_time": "00:08:05",
+    "emotion": "neutral",
+    "description": "PersonD listens as the group discusses the utility of the parachute silk. He remains calm and observant, not offering his own opinion yet.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:08:06",
+    "end_time": "00:08:11",
+    "emotion": "engaged",
+    "description": "PersonD speaks up, asking for clarification about the parachute silk, 'I mean, the parachute silk is also just the silk without the groups, Right?' He is actively seeking to understand the materials.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:08:12",
+    "end_time": "00:08:20",
+    "emotion": "thoughtful",
+    "description": "PersonD suggests a potential solution, 'So maybe we need combination,' gesturing with his hands. He appears to be actively contributing his ideas to the group.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:08:21",
+    "end_time": "00:08:35",
+    "emotion": "neutral",
+    "description": "PersonD listens to PersonB's thoughts on combining the compass and map. He remains quiet, observing the group's deliberation with a neutral expression.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:08:36",
+    "end_time": "00:08:39",
+    "emotion": "confident",
+    "description": "PersonD states his opinion, 'I think the composite work,' looking at the group with a confident expression, asserting his belief in the combined items' utility.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:08:40",
+    "end_time": "00:08:44",
+    "emotion": "neutral",
+    "description": "PersonD listens to PersonB's counter-question about why composites wouldn't work. He maintains a calm, listening posture, ready to respond.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:08:45",
+    "end_time": "00:08:48",
+    "emotion": "confident",
+    "description": "PersonD provides a clear, logical reason for his stance, 'Because it wasn't the ship.' He speaks with conviction, explaining his reasoning to the group.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:08:49",
+    "end_time": "00:08:55",
+    "emotion": "amused",
+    "description": "PersonD laughs along with the group at the joke about someone trying to put a lock on the ship. He appears to be enjoying the humorous exchange.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:08:56",
+    "end_time": "00:09:07",
+    "emotion": "neutral",
+    "description": "PersonD listens as PersonA checks for disagreement. He remains quiet, observing the group's dynamics with a neutral expression.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:09:08",
+    "end_time": "00:09:12",
+    "emotion": "thoughtful",
+    "description": "PersonD considers PersonA's point about needing to agree in the end. He appears to be reflecting on the importance of consensus in their decision-making process.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:09:13",
+    "end_time": "00:09:16",
+    "emotion": "confident",
+    "description": "PersonD asserts his priority, 'I would put the food in the first place,' speaking clearly and confidently, making his position known to the group.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:09:17",
+    "end_time": "00:09:20",
+    "emotion": "amused",
+    "description": "PersonD laughs along with the group at PersonA's comment about always wanting food. He seems to find the shared sentiment amusing.",
+    "confidence": 0.85
+}
+{
+    "start_time": "00:09:21",
+    "end_time": "00:09:27",
+    "emotion": "neutral",
+    "description": "PersonD listens as PersonA questions their previous choices. He remains quiet, observing the group's attempt to recall their strategy.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:09:28",
+    "end_time": "00:09:31",
+    "emotion": "thoughtful",
+    "description": "PersonD listens intently as PersonB tries to remember their first item. He appears to be mentally searching his own memory for the answer.",
+    "confidence": 0.8
+}
+{
+    "start_time": "00:09:32",
+    "end_time": "00:09:38",
+    "emotion": "neutral",
+    "description": "PersonD watches as PersonA and PersonB try to recall their previous choices. He remains in his passive, observant role, arms crossed.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:09:39",
+    "end_time": "00:09:46",
+    "emotion": "neutral",
+    "description": "PersonD listens as PersonB correctly identifies the first item as the map. He shows no visible reaction, simply continuing to observe the group's discussion.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:09:47",
+    "end_time": "00:09:53",
+    "emotion": "neutral",
+    "description": "PersonD remains quiet as PersonA and PersonB confirm the order of their previous selections. He maintains his calm, listening posture.",
+    "confidence": 0.9
+}
+{
+    "start_time": "00:09:54",
+    "end_time": "00:09:59",
+    "emotion": "neutral",
+    "description": "PersonD listens as PersonA and PersonB finalize their recollection of the third item. He remains composed and observant, not interrupting the conversation.",
+    "confidence": 0.9
+}

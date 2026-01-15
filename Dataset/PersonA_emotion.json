@@ -1,0 +1,406 @@
+{
+  "start_time": "00:00:00",
+  "end_time": "00:00:12",
+  "emotion": "focused",
+  "description": "PersonA is leaning over the table, intently reading or reviewing information on the screen. Her expression is serious and concentrated as she processes the task details.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:00:13",
+  "end_time": "00:00:28",
+  "emotion": "thoughtful",
+  "description": "PersonA continues to examine the table, occasionally looking up to speak. She appears to be thinking through the problem, her posture slightly hunched as she engages with the material and her teammates.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:00:29",
+  "end_time": "00:00:41",
+  "emotion": "curious",
+  "description": "PersonA listens to PersonB's point about damaged items, then points at the table while speaking. Her expression shows active engagement and a desire to understand the rules of the game, indicating curiosity.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:00:42",
+  "end_time": "00:00:52",
+  "emotion": "neutral",
+  "description": "PersonA stands upright, listening to PersonD. Her arms are crossed, and her expression is calm and attentive, showing she is processing the new phase of the task without strong emotion.",
+  "confidence": 0.75
+}
+{
+  "start_time": "00:00:53",
+  "end_time": "00:00:56",
+  "emotion": "happy",
+  "description": "PersonA breaks into a wide, genuine smile and laughs in response to something said by PersonB, showing amusement and enjoyment of the interaction.",
+  "confidence": 0.95
+}
+{
+  "start_time": "00:00:57",
+  "end_time": "00:01:05",
+  "emotion": "thoughtful",
+  "description": "After laughing, PersonA returns to a more contemplative state. She touches her face and looks down at the table, appearing to consider the implications of the conversation.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:01:06",
+  "end_time": "00:01:14",
+  "emotion": "confused",
+  "description": "PersonA looks puzzled as PersonB questions the individual nature of the task. Her brow furrows slightly, and she gestures with her hands as if trying to clarify the situation, indicating confusion.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:01:15",
+  "end_time": "00:01:21",
+  "emotion": "amused",
+  "description": "PersonA smiles and chuckles lightly as PersonB clarifies that it's her turn. The lighthearted moment suggests she finds the situation amusing rather than stressful.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:01:22",
+  "end_time": "00:01:35",
+  "emotion": "curious",
+  "description": "PersonA asks PersonB for her thought process, leaning in slightly. Her expression is engaged and inquisitive, showing a genuine interest in understanding her teammate's reasoning.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:01:36",
+  "end_time": "00:02:05",
+  "emotion": "focused",
+  "description": "PersonA listens intently to PersonB's explanation of her priorities. She maintains eye contact and a neutral, attentive expression, fully concentrating on the information being shared.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:02:06",
+  "end_time": "00:02:18",
+  "emotion": "thoughtful",
+  "description": "PersonA shares her own past strategy, reflecting on their previous success. She looks around at her team, suggesting she is considering how to apply this knowledge to the current situation.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:02:19",
+  "end_time": "00:02:25",
+  "emotion": "happy",
+  "description": "PersonA smiles broadly as PersonB talks about using the parachute silk. Her expression is relaxed and amused, enjoying the creative ideas being discussed.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:02:26",
+  "end_time": "00:02:38",
+  "emotion": "thoughtful",
+  "description": "PersonA listens to PersonB's idea about carrying food concentrate and then offers an alternative use for the silk (as a stretcher). Her expression is pensive as she contributes to the brainstorming.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:02:39",
+  "end_time": "00:02:44",
+  "emotion": "amused",
+  "description": "PersonA laughs along with the group at PersonB's joke about tying up rebels. Her body language is relaxed, and she clearly finds the humor in the comment.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:02:45",
+  "end_time": "00:02:58",
+  "emotion": "thoughtful",
+  "description": "PersonA listens to PersonB's final thoughts on the FM receiver, nodding slightly. She appears to be weighing the importance of this item against others, showing deep consideration.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:02:59",
+  "end_time": "00:03:12",
+  "emotion": "confused",
+  "description": "PersonA expresses a scientific doubt about jumping on the moon, asking if people would float away. Her tone and facial expression convey genuine uncertainty about physics in a low-gravity environment.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:03:13",
+  "end_time": "00:03:22",
+  "emotion": "skeptical",
+  "description": "PersonA responds to PersonB's suggestion to tie things together, expressing doubt with a slight shake of her head and a questioning look, indicating skepticism about the practicality of the idea.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:03:23",
+  "end_time": "00:03:35",
+  "emotion": "uncertain",
+  "description": "PersonA continues to question the physics of the moon's gravity, raising her hand in a gesture of uncertainty. She seems unsure whether her concern is valid or just a childish fear.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:03:36",
+  "end_time": "00:03:45",
+  "emotion": "relaxed",
+  "description": "PersonA smiles and laughs after PersonB jokes about going to the moon. Her demeanor is light and carefree, showing she is enjoying the playful atmosphere of the discussion.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:03:46",
+  "end_time": "00:03:57",
+  "emotion": "thoughtful",
+  "description": "PersonA listens to PersonB's plan for using oxygen tanks and then offers her own idea about using them to light flares. Her expression is focused as she builds on the team's ideas.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:03:58",
+  "end_time": "00:04:08",
+  "emotion": "neutral",
+  "description": "PersonA listens to PersonD's reminder that it's time for an individual round. Her expression is calm and accepting, showing she is ready to move to the next phase of the task.",
+  "confidence": 0.75
+}
+{
+  "start_time": "00:04:09",
+  "end_time": "00:04:16",
+  "emotion": "amused",
+  "description": "PersonA laughs at PersonD's comment about wanting to survive. Her smile is wide and her eyes crinkle, indicating she finds the straightforward statement funny and endearing.",
+  "confidence": 0.95
+}
+{
+  "start_time": "00:04:17",
+  "end_time": "00:04:28",
+  "emotion": "focused",
+  "description": "PersonA leans over the table again, actively engaging with the interface. She is concentrating on the task at hand, preparing to make her individual choices.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:04:29",
+  "end_time": "00:04:42",
+  "emotion": "thoughtful",
+  "description": "PersonA expresses her ongoing confusion about magnetic items, specifically the radio transmitter. She gestures towards the table, indicating she is trying to reconcile her understanding with the available options.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:04:43",
+  "end_time": "00:04:55",
+  "emotion": "curious",
+  "description": "PersonA asks PersonD for clarification on how radio frequencies work, showing a strong desire to understand the technical aspects of the items before making a decision.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:04:56",
+  "end_time": "00:05:03",
+  "emotion": "thoughtful",
+  "description": "PersonA considers PersonB's reassurance that the radio will work on the moon. She looks down at the table, seemingly weighing this information against her own doubts.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:05:04",
+  "end_time": "00:05:10",
+  "emotion": "focused",
+  "description": "PersonA begins to list her priorities, starting with food concentrate and then the rope. Her expression is serious and determined as she makes her selections.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:05:11",
+  "end_time": "00:05:20",
+  "emotion": "thoughtful",
+  "description": "PersonA reflects on their previous strategy of prioritizing flares and realizes they might need matches to ignite them. Her expression is one of realization and careful consideration.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:05:21",
+  "end_time": "00:05:32",
+  "emotion": "confused",
+  "description": "PersonA voices her doubt that matches would work on the moon without oxygen. She looks around for confirmation, her brow furrowed in confusion about the science involved.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:05:33",
+  "end_time": "00:05:40",
+  "emotion": "thoughtful",
+  "description": "PersonA proposes a creative solution: using oxygen from the tanks to light the matches. Her expression is one of inventive problem-solving as she tries to overcome the obstacle.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:05:41",
+  "end_time": "00:05:51",
+  "emotion": "enthusiastic",
+  "description": "PersonA gets excited about her idea, clapping her hands and explaining how to release a little oxygen into a raft to create a controlled environment for lighting a flare. Her energy is high and positive.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:05:52",
+  "end_time": "00:06:01",
+  "emotion": "amused",
+  "description": "PersonA laughs along with PersonC and PersonB as they joke about building a new spaceship. Her laughter is spontaneous and joyful, showing she is enjoying the collaborative and humorous dynamic.",
+  "confidence": 0.95
+}
+{
+  "start_time": "00:06:02",
+  "end_time": "00:06:11",
+  "emotion": "confident",
+  "description": "PersonA states her core principle for prioritization: food and water first, then tools for reaching the destination fastest. Her tone is assertive and clear, showing confidence in her strategic approach.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:06:12",
+  "end_time": "00:06:22",
+  "emotion": "focused",
+  "description": "PersonA lists her top three picks: food concentrate, radio transmitter, and then food concentrate again (likely a slip-up). She is concentrating on finalizing her individual ranking.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:06:23",
+  "end_time": "00:06:32",
+  "emotion": "frustrated",
+  "description": "PersonA expresses frustration, saying 'I feel like I'm trying' and then stating that flares will be useless if they can't be lit. Her tone is exasperated, indicating difficulty with the constraints of the task.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:06:33",
+  "end_time": "00:06:41",
+  "emotion": "resigned",
+  "description": "PersonA agrees with PersonB that the flares are useless without a way to light them. Her expression is one of acceptance of this limitation, showing resignation to the problem.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:06:42",
+  "end_time": "00:06:52",
+  "emotion": "thoughtful",
+  "description": "PersonA acknowledges that their current set of items is different from the previous round. She is mentally recalibrating her strategy based on the new information.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:06:53",
+  "end_time": "00:07:01",
+  "emotion": "focused",
+  "description": "PersonA begins to recount the items from the previous round, trying to remember their exact order. Her concentration is evident as she works to recall the details.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:07:02",
+  "end_time": "00:07:15",
+  "emotion": "thoughtful",
+  "description": "PersonA listens to PersonB's recollection of the previous items, nodding along. She is actively comparing the two sets of items in her mind, showing deep thought.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:07:16",
+  "end_time": "00:07:26",
+  "emotion": "focused",
+  "description": "PersonA confirms PersonB's list, adding the life raft and stellar map with milk to the memory. She is meticulously reconstructing the past scenario to inform the present.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:07:27",
+  "end_time": "00:07:36",
+  "emotion": "thoughtful",
+  "description": "PersonA continues to discuss the previous rankings, mentioning the magnetic compass. She is carefully analyzing the logic behind their past decisions.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:07:37",
+  "end_time": "00:07:45",
+  "emotion": "frustrated",
+  "description": "PersonA admits she keeps forgetting the heating items and then remembers the life preservers for the pistol. Her tone is slightly exasperated as she struggles with her memory.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:07:46",
+  "end_time": "00:07:51",
+  "emotion": "amused",
+  "description": "PersonA laughs at PersonB's joke about the pistol. Her laughter is genuine and shared with the group, breaking the tension of the frustrating memory lapse.",
+  "confidence": 0.95
+}
+{
+  "start_time": "00:07:52",
+  "end_time": "00:08:00",
+  "emotion": "thoughtful",
+  "description": "PersonA suggests using the nylon for the raft, indicating she is still brainstorming practical applications for the items. Her expression is one of creative problem-solving.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:08:01",
+  "end_time": "00:08:08",
+  "emotion": "focused",
+  "description": "PersonA explains her idea for using the silk to carry stuff, leaning forward to emphasize her point. She is deeply engaged in developing a functional use for the material.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:08:09",
+  "end_time": "00:08:17",
+  "emotion": "curious",
+  "description": "PersonA listens to PersonD's clarification about the parachute silk and then looks thoughtful, processing this new piece of information about the item's composition.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:08:18",
+  "end_time": "00:08:27",
+  "emotion": "thoughtful",
+  "description": "PersonA considers PersonB's idea of combining the compass with the map. She is evaluating the synergy between different items, showing strategic thinking.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:08:28",
+  "end_time": "00:08:36",
+  "emotion": "confused",
+  "description": "PersonA listens to PersonB's uncertainty about the solar-powered FM receiver and other items. Her expression is one of shared confusion, as she also struggles to evaluate these items.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:08:37",
+  "end_time": "00:08:45",
+  "emotion": "amused",
+  "description": "PersonA laughs at PersonD's comment about composites not working and PersonB's follow-up joke. She is clearly enjoying the lighthearted banter among the team.",
+  "confidence": 0.95
+}
+{
+  "start_time": "00:08:46",
+  "end_time": "00:08:55",
+  "emotion": "amused",
+  "description": "PersonA continues to laugh as PersonB jokes about someone having an alien. Her body language is relaxed, and she is fully engaged in the humorous exchange.",
+  "confidence": 0.95
+}
+{
+  "start_time": "00:08:56",
+  "end_time": "00:09:04",
+  "emotion": "neutral",
+  "description": "PersonA stands quietly, listening to the group. Her expression is calm and observant as she takes in the final comments before the group reaches a consensus.",
+  "confidence": 0.75
+}
+{
+  "start_time": "00:09:05",
+  "end_time": "00:09:12",
+  "emotion": "thoughtful",
+  "description": "PersonA expresses a mild disagreement but immediately follows up by emphasizing the need for discussion and eventual agreement. Her expression is serious but cooperative.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:09:13",
+  "end_time": "00:09:20",
+  "emotion": "focused",
+  "description": "PersonA listens to PersonD's suggestion to prioritize food. She is concentrating on the argument, considering how it fits into the overall strategy.",
+  "confidence": 0.9
+}
+{
+  "start_time": "00:09:21",
+  "end_time": "00:09:28",
+  "emotion": "curious",
+  "description": "PersonA asks what the team did the first time, looking to PersonB for the answer. Her expression is inquisitive as she seeks to compare past and present strategies.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:09:29",
+  "end_time": "00:09:37",
+  "emotion": "thoughtful",
+  "description": "PersonA listens to PersonB's recollection of the first item (the map) and then seems to ponder it, her hand resting on her chin as she thinks.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:09:38",
+  "end_time": "00:09:45",
+  "emotion": "confused",
+  "description": "PersonA forgets the second item and looks momentarily lost. Her expression shows a brief moment of mental block as she tries to recall the sequence.",
+  "confidence": 0.8
+}
+{
+  "start_time": "00:09:46",
+  "end_time": "00:09:54",
+  "emotion": "thoughtful",
+  "description": "PersonA listens as PersonB reminds her that milk was the second item. She nods, absorbing the information and mentally reconstructing the list.",
+  "confidence": 0.85
+}
+{
+  "start_time": "00:09:55",
+  "end_time": "00:10:00",
+  "emotion": "focused",
+  "description": "PersonA confirms that the life raft was the third item, her expression becoming more certain as she pieces together the correct order from memory.",
+  "confidence": 0.9
+}

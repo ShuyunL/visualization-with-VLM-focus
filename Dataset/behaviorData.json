@@ -1,0 +1,1044 @@
+{
+    "start_time": "00:00:00",
+    "end_time": "00:00:15",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.92,
+    "description": "PersonA is speaking and gesturing with her right hand towards the table in front of the group."
+}
+{
+    "start_time": "00:00:16",
+    "end_time": "00:00:24",
+    "behavior": "pointing_down",
+    "interaction": "true",
+    "target": "table",
+    "confidence": 0.95,
+    "description": "PersonA leans forward and points with her right index finger at the surface of the table."
+}
+{
+    "start_time": "00:00:25",
+    "end_time": "00:00:30",
+    "behavior": "listening_nodding",
+    "interaction": "true",
+    "target": "PersonB",
+    "confidence": 0.88,
+    "description": "PersonA turns her head to look at PersonB and nods slightly while listening."
+}
+{
+    "start_time": "00:00:31",
+    "end_time": "00:00:36",
+    "behavior": "pointing_down",
+    "interaction": "true",
+    "target": "table",
+    "confidence": 0.93,
+    "description": "PersonA points down at the table again with her right index finger while speaking."
+}
+{
+    "start_time": "00:00:37",
+    "end_time": "00:00:43",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.85,
+    "description": "PersonA listens to the group discussion with her arms crossed over her chest."
+}
+{
+    "start_time": "00:00:44",
+    "end_time": "00:00:50",
+    "behavior": "looking_down",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.90,
+    "description": "PersonA looks down towards the table, appearing to read or examine something on its surface."
+}
+{
+    "start_time": "00:00:51",
+    "end_time": "00:00:55",
+    "behavior": "laughing",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.96,
+    "description": "PersonA laughs, tilting her head back slightly and smiling broadly."
+}
+{
+    "start_time": "00:00:56",
+    "end_time": "00:01:00",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA speaks to the group and gestures with her left hand."
+}
+{
+    "start_time": "00:01:01",
+    "end_time": "00:01:05",
+    "behavior": "touching_face",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.91,
+    "description": "PersonA briefly touches her face near her eye with her right hand."
+}
+{
+    "start_time": "00:01:06",
+    "end_time": "00:01:10",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards the center of the group."
+}
+{
+    "start_time": "00:01:11",
+    "end_time": "00:01:15",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, turning her head slightly to address them."
+}
+{
+    "start_time": "00:01:16",
+    "end_time": "00:01:20",
+    "behavior": "gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA makes a small gesture with her right hand while speaking to the group."
+}
+{
+    "start_time": "00:01:21",
+    "end_time": "00:01:25",
+    "behavior": "listening_nodding",
+    "interaction": "true",
+    "target": "PersonB",
+    "confidence": 0.87,
+    "description": "PersonA nods her head while listening to PersonB speak."
+}
+{
+    "start_time": "00:01:26",
+    "end_time": "00:01:30",
+    "behavior": "pointing_down",
+    "interaction": "true",
+    "target": "table",
+    "confidence": 0.94,
+    "description": "PersonA points down at the table with her right index finger."
+}
+{
+    "start_time": "00:01:31",
+    "end_time": "00:01:35",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking down at the table."
+}
+{
+    "start_time": "00:01:36",
+    "end_time": "00:01:40",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand towards the group."
+}
+{
+    "start_time": "00:01:41",
+    "end_time": "00:01:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.85,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:01:46",
+    "end_time": "00:01:50",
+    "behavior": "touching_chin",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.92,
+    "description": "PersonA rests her chin on her right hand, appearing thoughtful."
+}
+{
+    "start_time": "00:01:51",
+    "end_time": "00:01:55",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA continues to listen with her arms crossed and her chin resting on her hand."
+}
+{
+    "start_time": "00:01:56",
+    "end_time": "00:02:00",
+    "behavior": "looking_down",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.90,
+    "description": "PersonA looks down at the table, away from the other participants."
+}
+{
+    "start_time": "00:02:01",
+    "end_time": "00:02:05",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:02:06",
+    "end_time": "00:02:10",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking up and making eye contact with them."
+}
+{
+    "start_time": "00:02:11",
+    "end_time": "00:02:15",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:02:16",
+    "end_time": "00:02:20",
+    "behavior": "smiling",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.93,
+    "description": "PersonA smiles while listening to the conversation."
+}
+{
+    "start_time": "00:02:21",
+    "end_time": "00:02:25",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:02:26",
+    "end_time": "00:02:30",
+    "behavior": "pointing_down",
+    "interaction": "true",
+    "target": "table",
+    "confidence": 0.95,
+    "description": "PersonA points down at the table with her right index finger while speaking."
+}
+{
+    "start_time": "00:02:31",
+    "end_time": "00:02:35",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:02:36",
+    "end_time": "00:02:40",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:02:41",
+    "end_time": "00:02:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:02:46",
+    "end_time": "00:02:50",
+    "behavior": "looking_down",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.91,
+    "description": "PersonA looks down at the table, appearing to think."
+}
+{
+    "start_time": "00:02:51",
+    "end_time": "00:02:55",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.92,
+    "description": "PersonA speaks to the group, looking up and engaging with them."
+}
+{
+    "start_time": "00:02:56",
+    "end_time": "00:03:00",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:03:01",
+    "end_time": "00:03:05",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:03:06",
+    "end_time": "00:03:10",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:03:11",
+    "end_time": "00:03:15",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:03:16",
+    "end_time": "00:03:20",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonD."
+}
+{
+    "start_time": "00:03:21",
+    "end_time": "00:03:25",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:03:26",
+    "end_time": "00:03:30",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonD."
+}
+{
+    "start_time": "00:03:31",
+    "end_time": "00:03:35",
+    "behavior": "laughing",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.94,
+    "description": "PersonA laughs, tilting her head back slightly and smiling."
+}
+{
+    "start_time": "00:03:36",
+    "end_time": "00:03:40",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:03:41",
+    "end_time": "00:03:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:03:46",
+    "end_time": "00:03:50",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:03:51",
+    "end_time": "00:03:55",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:03:56",
+    "end_time": "00:04:00",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:04:01",
+    "end_time": "00:04:05",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonD."
+}
+{
+    "start_time": "00:04:06",
+    "end_time": "00:04:10",
+    "behavior": "looking_down",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.90,
+    "description": "PersonA looks down at the table, appearing to think."
+}
+{
+    "start_time": "00:04:11",
+    "end_time": "00:04:15",
+    "behavior": "smiling",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.92,
+    "description": "PersonA smiles while listening to the conversation."
+}
+{
+    "start_time": "00:04:16",
+    "end_time": "00:04:20",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:04:21",
+    "end_time": "00:04:25",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:04:26",
+    "end_time": "00:04:30",
+    "behavior": "pointing_down",
+    "interaction": "true",
+    "target": "table",
+    "confidence": 0.95,
+    "description": "PersonA points down at the table with her right index finger while speaking."
+}
+{
+    "start_time": "00:04:31",
+    "end_time": "00:04:35",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:04:36",
+    "end_time": "00:04:40",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:04:41",
+    "end_time": "00:04:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonD."
+}
+{
+    "start_time": "00:04:46",
+    "end_time": "00:04:50",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:04:51",
+    "end_time": "00:04:55",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:04:56",
+    "end_time": "00:05:00",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:05:01",
+    "end_time": "00:05:05",
+    "behavior": "pointing_down",
+    "interaction": "true",
+    "target": "table",
+    "confidence": 0.95,
+    "description": "PersonA points down at the table with her right index finger while speaking."
+}
+{
+    "start_time": "00:05:06",
+    "end_time": "00:05:10",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:05:11",
+    "end_time": "00:05:15",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:05:16",
+    "end_time": "00:05:20",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:05:21",
+    "end_time": "00:05:25",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:05:26",
+    "end_time": "00:05:30",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:05:31",
+    "end_time": "00:05:35",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:05:36",
+    "end_time": "00:05:40",
+    "behavior": "pointing_down",
+    "interaction": "true",
+    "target": "table",
+    "confidence": 0.95,
+    "description": "PersonA points down at the table with her right index finger while speaking."
+}
+{
+    "start_time": "00:05:41",
+    "end_time": "00:05:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:05:46",
+    "end_time": "00:05:50",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:05:51",
+    "end_time": "00:05:55",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonC."
+}
+{
+    "start_time": "00:05:56",
+    "end_time": "00:06:00",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:06:01",
+    "end_time": "00:06:05",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:06:06",
+    "end_time": "00:06:10",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:06:11",
+    "end_time": "00:06:15",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:06:16",
+    "end_time": "00:06:20",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:06:21",
+    "end_time": "00:06:25",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:06:26",
+    "end_time": "00:06:30",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:06:31",
+    "end_time": "00:06:35",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:06:36",
+    "end_time": "00:06:40",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:06:41",
+    "end_time": "00:06:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:06:46",
+    "end_time": "00:06:50",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:06:51",
+    "end_time": "00:06:55",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:06:56",
+    "end_time": "00:07:00",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:07:01",
+    "end_time": "00:07:05",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:07:06",
+    "end_time": "00:07:10",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:07:11",
+    "end_time": "00:07:15",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:07:16",
+    "end_time": "00:07:20",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:07:21",
+    "end_time": "00:07:25",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:07:26",
+    "end_time": "00:07:30",
+    "behavior": "speaking_gesturing",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.89,
+    "description": "PersonA speaks and gestures with her right hand while talking to the group."
+}
+{
+    "start_time": "00:07:31",
+    "end_time": "00:07:35",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:07:36",
+    "end_time": "00:07:40",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:07:41",
+    "end_time": "00:07:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:07:46",
+    "end_time": "00:07:50",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:07:51",
+    "end_time": "00:07:55",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:07:56",
+    "end_time": "00:08:00",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:08:01",
+    "end_time": "00:08:05",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:08:06",
+    "end_time": "00:08:10",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:08:11",
+    "end_time": "00:08:15",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonD."
+}
+{
+    "start_time": "00:08:16",
+    "end_time": "00:08:20",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:08:21",
+    "end_time": "00:08:25",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:08:26",
+    "end_time": "00:08:30",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:08:31",
+    "end_time": "00:08:35",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:08:36",
+    "end_time": "00:08:40",
+    "behavior": "smiling",
+    "interaction": "false",
+    "target": "none",
+    "confidence": 0.93,
+    "description": "PersonA smiles while listening to the conversation."
+}
+{
+    "start_time": "00:08:41",
+    "end_time": "00:08:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonD."
+}
+{
+    "start_time": "00:08:46",
+    "end_time": "00:08:50",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:08:51",
+    "end_time": "00:08:55",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:08:56",
+    "end_time": "00:09:00",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:09:01",
+    "end_time": "00:09:05",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:09:06",
+    "end_time": "00:09:10",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:09:11",
+    "end_time": "00:09:15",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonD."
+}
+{
+    "start_time": "00:09:16",
+    "end_time": "00:09:20",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:09:21",
+    "end_time": "00:09:25",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:09:26",
+    "end_time": "00:09:30",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:09:31",
+    "end_time": "00:09:35",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.86,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:09:36",
+    "end_time": "00:09:40",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:09:41",
+    "end_time": "00:09:45",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.88,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:09:46",
+    "end_time": "00:09:50",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.90,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
+{
+    "start_time": "00:09:51",
+    "end_time": "00:09:55",
+    "behavior": "listening_crossing_arms",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.87,
+    "description": "PersonA listens with her arms crossed, looking towards PersonB."
+}
+{
+    "start_time": "00:09:56",
+    "end_time": "00:10:00",
+    "behavior": "speaking",
+    "interaction": "true",
+    "target": "group",
+    "confidence": 0.91,
+    "description": "PersonA speaks to the group, looking at them directly."
+}
